@@ -367,7 +367,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="241.9" default-y="-20">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -379,7 +379,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="252.69" default-y="-15">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -566,7 +566,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="166.59" default-y="-10">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -578,7 +578,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-5">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -691,7 +691,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="166.59" default-y="0">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -704,7 +704,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="5">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -1628,48 +1628,50 @@ CONTRE-BASSES.</instrument-name>
         <stem>down</stem>
         </note>
       <note default-x="180.67" default-y="0">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>F</step>
           <alter>1</alter>
           <octave>5</octave>
           </pitch>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>up</stem>
         <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
         </note>
       <note default-x="180.67" default-y="10">
-        <grace/>
+        <grace slash="no"/>
         <chord/>
         <pitch>
           <step>A</step>
           <octave>5</octave>
           </pitch>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>up</stem>
         </note>
       <note default-x="193.93" default-y="5">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>G</step>
           <octave>5</octave>
           </pitch>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>up</stem>
         <beam number="1">end</beam>
+        <beam number="2">end</beam>
         </note>
       <note default-x="193.93" default-y="15">
-        <grace/>
+        <grace slash="no"/>
         <chord/>
         <pitch>
           <step>B</step>
           <octave>5</octave>
           </pitch>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>up</stem>
         </note>
       </measure>
@@ -2492,7 +2494,7 @@ CONTRE-BASSES.</instrument-name>
         <duration>16</duration>
         </backup>
       <note default-x="10" default-y="-20">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -2501,19 +2503,20 @@ CONTRE-BASSES.</instrument-name>
         <type>16th</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
-        <beam number="2">forward hook</beam>
+        <beam number="2">begin</beam>
         </note>
       <note default-x="20.8" default-y="-15">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>C</step>
           <alter>1</alter>
           <octave>5</octave>
           </pitch>
         <voice>2</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>down</stem>
         <beam number="1">end</beam>
+        <beam number="2">end</beam>
         </note>
       <note default-x="33.09" default-y="5">
         <pitch>
@@ -8153,7 +8156,7 @@ CONTRE-BASSES.</instrument-name>
         <duration>16</duration>
         </backup>
       <note default-x="10" default-y="-162.88">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -8165,7 +8168,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="20.8" default-y="-157.88">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -8491,7 +8494,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="166.59" default-y="-197.88">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>D</step>
           <octave>4</octave>
@@ -8503,7 +8506,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-192.88">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -8616,7 +8619,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="166.59" default-y="-187.88">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -8629,7 +8632,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-182.88">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -9709,28 +9712,51 @@ CONTRE-BASSES.</instrument-name>
         <stem>up</stem>
         </note>
       <note default-x="183.13" default-y="-186.95">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>F</step>
           <alter>1</alter>
           <octave>4</octave>
           </pitch>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>up</stem>
         <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
         </note>
-      <note default-x="193.93" default-y="-186.95">
-        <grace/>
+      <note default-x="183.13" default-y="-176.95">
+        <grace slash="no"/>
+        <chord/>
         <pitch>
-          <step>F</step>
-          <alter>1</alter>
+          <step>A</step>
           <octave>4</octave>
           </pitch>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
+        <stem>up</stem>
+        </note>
+      <note default-x="193.93" default-y="-181.95">
+        <grace slash="no"/>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+          </pitch>
+        <voice>1</voice>
+        <type>16th</type>
         <stem>up</stem>
         <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        </note>
+      <note default-x="193.93" default-y="-171.95">
+        <grace slash="no"/>
+        <chord/>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+          </pitch>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>up</stem>
         </note>
       </measure>
     <measure number="32" width="232.79">
@@ -10326,27 +10352,29 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="225.68" default-y="-171.95">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>B</step>
           <octave>4</octave>
           </pitch>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>up</stem>
         <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
         </note>
       <note default-x="236.47" default-y="-166.95">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>C</step>
           <alter>1</alter>
           <octave>5</octave>
           </pitch>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>up</stem>
         <beam number="1">end</beam>
+        <beam number="2">end</beam>
         </note>
       </measure>
     <measure number="40" width="101.69">
@@ -11349,7 +11377,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="166.59" default-y="-325.75">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -11361,7 +11389,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-320.75">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -11474,7 +11502,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="166.59" default-y="-315.75">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -11487,7 +11515,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-310.75">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>G</step>
           <octave>3</octave>
@@ -13893,7 +13921,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="221.3" default-y="-491.2">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -13905,7 +13933,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="232.1" default-y="-486.2">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -14244,7 +14272,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="166.59" default-y="-526.2">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>D</step>
           <octave>4</octave>
@@ -14256,7 +14284,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-521.2">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -14369,7 +14397,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="166.59" default-y="-516.2">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -14382,7 +14410,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-511.2">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -15205,7 +15233,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="184.66" default-y="-485.14">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -15217,7 +15245,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="195.45" default-y="-480.14">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -15890,27 +15918,29 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="225.68" default-y="-498.26">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>B</step>
           <octave>4</octave>
           </pitch>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>up</stem>
         <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
         </note>
       <note default-x="236.47" default-y="-493.26">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>C</step>
           <alter>1</alter>
           <octave>5</octave>
           </pitch>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>up</stem>
         <beam number="1">end</beam>
+        <beam number="2">end</beam>
         </note>
       </measure>
     <measure number="40" width="101.69">
@@ -17136,7 +17166,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="221.3" default-y="-654.08">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -17148,7 +17178,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="232.1" default-y="-649.08">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -17487,7 +17517,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="165.51" default-y="-684.08">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -17500,7 +17530,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-679.08">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>D</step>
           <octave>4</octave>
@@ -17613,7 +17643,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="166.59" default-y="-664.08">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -17625,7 +17655,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-659.08">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -18377,7 +18407,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="184.66" default-y="-646.12">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -18389,7 +18419,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="195.45" default-y="-641.12">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -19062,27 +19092,29 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="225.68" default-y="-650.21">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>B</step>
           <octave>4</octave>
           </pitch>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>up</stem>
         <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
         </note>
       <note default-x="236.47" default-y="-645.21">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>C</step>
           <alter>1</alter>
           <octave>5</octave>
           </pitch>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>up</stem>
         <beam number="1">end</beam>
+        <beam number="2">end</beam>
         </note>
       </measure>
     <measure number="40" width="101.69">
@@ -20524,7 +20556,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="165.51" default-y="-859.53">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -20536,7 +20568,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-854.53">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -20649,7 +20681,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="166.59" default-y="-849.53">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -20662,7 +20694,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-844.53">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>G</step>
           <octave>3</octave>
@@ -22752,7 +22784,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="166.59" default-y="-987.41">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -22765,7 +22797,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-982.41">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -22884,7 +22916,7 @@ CONTRE-BASSES.</instrument-name>
           </notations>
         </note>
       <note default-x="166.59" default-y="-972.41">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -22897,7 +22929,7 @@ CONTRE-BASSES.</instrument-name>
         <beam number="2">begin</beam>
         </note>
       <note default-x="177.39" default-y="-967.41">
-        <grace/>
+        <grace slash="no"/>
         <pitch>
           <step>G</step>
           <octave>3</octave>
